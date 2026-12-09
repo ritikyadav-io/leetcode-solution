@@ -50,6 +50,7 @@ Contains topicwise list of solved problems.
 | [1470-shuffle-the-array](https://github.com/ritikyadav-io/leetcode-solution/tree/main/1470-shuffle-the-array/) | Easy |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ritikyadav-io/leetcode-solution/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ritikyadav-io/leetcode-solution/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/ritikyadav-io/leetcode-solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ritikyadav-io/leetcode-solution/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ritikyadav-io/leetcode-solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/ritikyadav-io/leetcode-solution/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -90,6 +91,7 @@ Contains topicwise list of solved problems.
 | [0349-intersection-of-two-arrays](https://github.com/ritikyadav-io/leetcode-solution/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/ritikyadav-io/leetcode-solution/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/ritikyadav-io/leetcode-solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/ritikyadav-io/leetcode-solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/ritikyadav-io/leetcode-solution/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ritikyadav-io/leetcode-solution/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ritikyadav-io/leetcode-solution/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -191,6 +193,7 @@ Contains topicwise list of solved problems.
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/ritikyadav-io/leetcode-solution/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ritikyadav-io/leetcode-solution/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ritikyadav-io/leetcode-solution/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/ritikyadav-io/leetcode-solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/ritikyadav-io/leetcode-solution/tree/main/2409-count-days-spent-together/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ritikyadav-io/leetcode-solution/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ritikyadav-io/leetcode-solution/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -466,4 +469,8 @@ Contains topicwise list of solved problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ritikyadav-io/leetcode-solution/tree/main/0005-longest-palindromic-substring/) | Medium |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2301-match-substring-after-replacement](https://github.com/ritikyadav-io/leetcode-solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 <!---LeetCode Topics End-->
