@@ -1,10 +1,10 @@
-class Solution(object):
+class Solution:
     def maxProfit(self, prices):
-        max_profit=0
-        min_val=float("inf")
-        n =len(prices)
-        for i in range(0,n):
-            min_val=min(min_val,prices[i])
-            max_profit=max(max_profit,prices[i]-min_val)
-        return max_profit
+        min_price = prices[0]  # Pehle din ka price hi sabse sasta maan lo
+        max_profit = 0
         
+        for price in prices:
+            min_price = min(min_price, price)              # Sabse sasta buying price update karo
+            max_profit = max(max_profit, price - min_price) # Max profit check karo
+            
+        return max_profit
