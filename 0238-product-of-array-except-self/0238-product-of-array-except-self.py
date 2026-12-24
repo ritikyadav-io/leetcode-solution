@@ -1,15 +1,21 @@
 class Solution:
-    def productExceptSelf(self, nums: list[int]) -> list[int]:
-        n=len(nums)
-        ans = [1]*n
-        for i in range(1,n):
-            ans[i]=ans[i-1]*nums[i-1]
+    def productExceptSelf(self, nums):
 
-            rightproduct=1
+        n = len(nums)
+        ans = [1] * n
 
-        for i in range(n-1,-1,-1):
-            ans[i]=ans[i]*rightproduct
+        prefix = 1  # Left side ka product
 
-            rightproduct = rightproduct*nums[i]
+        for i in range(n):
+
+            ans[i] = prefix    # Left product store karo
+            prefix *= nums[i]  # Current element include karo
+
+        suffix = 1  # Right side ka product
+
+        for i in range(n - 1, -1, -1):
+
+            ans[i] *= suffix   # Right product multiply karo
+            suffix *= nums[i]  # Suffix update karo
+
         return ans
-        
