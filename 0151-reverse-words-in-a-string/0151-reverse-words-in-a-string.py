@@ -1,4 +1,8 @@
-class Solution(object):
+class Solution:
     def reverseWords(self, s):
-        return " ".join(s.split()[::-1])
-        
+
+        words = s.split()  # Words alag karo, extra spaces hatao
+
+        words.reverse()    # Words ka order reverse karo
+
+        return " ".join(words)  # Single space se jodo
