@@ -1,8 +1,15 @@
 class Solution:
     def canJump(self, nums):
-        max_reach = 0
-        for i, jump in enumerate(nums):
-            if i > max_reach:
-                return False  # Yahan tak pahunch hi nahi sakte
-            max_reach = max(max_reach, i + jump)
+
+        reach = 0  # Maximum reachable index
+
+        for i in range(len(nums)):
+
+            # Agar current index tak pahunch hi nahi sakte
+            if i > reach:
+                return False
+
+            # Maximum kitna aage ja sakte hain
+            reach = max(reach, i + nums[i])
+
         return True
